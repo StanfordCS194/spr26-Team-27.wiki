@@ -16,9 +16,9 @@
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
 ![Photo of Kelly Bonilla Guzmán](https://github.com/user-attachments/assets/ecca42f1-123a-4c04-b2cf-9416909d4d68) | Kelly Bonilla Guzmán | Classic Industry Full-Stack Development, Design | Eager to learn, solve challenging problems they've never encountered before, create impact, all while having fun :) | AI, Building from Zero | AI
-Photo | Amelia | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, Interpersonal communication
-Photo | Evan | AI, Machine Learning, Programming, GUI skills | Loves learning new programming languages | MatLAB | bad memory
-Photo | Andrea | Machine Learning, Audio recording, Signal processing, Statistical analysis | Strong opinions, very abstract thinker, Big PIcture guy | Rapid prototyping, project management | Sensitive to environments
+Photo | Vedant | [] | [] | [] | []
+Photo | Zara | [] | [] | [] | []
+Photo | Amrit | [] | [] | [] | []
 
 ## Team Communication
 
