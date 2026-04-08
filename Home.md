@@ -20,7 +20,7 @@ Photo | Vedant | [] | [] | [] | []
 Photo | Zara | [] | [] | [] | []
 Photo | Amrit | [] | [] | [] | []
 
-## Team Communication
+## Contact Us
 
 - Slack was the main source of communication for our team. You can find the chat here: [Slack](https://stanford.enterprise.slack.com/archives/C0AR53VTUMU) 
 - Alternatively, we can be reached here: {kkellyb, [], [], []}@stanford.edu
