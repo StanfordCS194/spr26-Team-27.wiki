@@ -17,10 +17,10 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
 ![Photo of Kelly Bonilla Guzmán](https://github.com/user-attachments/assets/ecca42f1-123a-4c04-b2cf-9416909d4d68) | Kelly Bonilla Guzmán | Classic Industry Full-Stack Development, Design | Eager to learn, solve challenging problems they've never encountered before, create impact, all while having fun :) | AI, Building from Zero | AI
 Photo | Vedant | [] | [] | [] | []
-Photo | Zara | [] | [] | [] | []
+![Uploading Nicopfp.jpg…]() | Zara Rutherford | Systems and Signals Engineering | Full-Stack Development | AI
 Photo | Amrit | [] | [] | [] | []
 
 ## Contact Us
 
 - Slack was the main source of communication for our team. You can find the chat here: [Slack](https://stanford.enterprise.slack.com/archives/C0AR53VTUMU) 
-- Alternatively, we can be reached here: {kkellyb, [], [], []}@stanford.edu
+- Alternatively, we can be reached here: {kkellyb, zararuth, [], []}@stanford.edu
