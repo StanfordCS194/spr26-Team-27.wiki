@@ -11,6 +11,9 @@
 ## Our Theme Song
 [Ain't it Fun](https://youtu.be/EFEmTsfFL5A?si=12NoO-_wIl5jWrOd) to go to lecture :)
 
+## Relevant Links/Docs
+- [PRD](https://docs.google.com/document/d/1Gvem81Z-tLmOGFXxC-xu5KA1wRQ3ARRCqGBhnHZoBs8/edit?tab=t.0)
+
 ## Meet The Team
 
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
