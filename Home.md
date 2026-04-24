@@ -13,6 +13,7 @@
 
 ## Relevant Links/Docs
 [PRD](https://docs.google.com/document/d/1Gvem81Z-tLmOGFXxC-xu5KA1wRQ3ARRCqGBhnHZoBs8/edit?tab=t.0)
+[Customer Discovery Summary]()
 
 ## Meet The Team
 
