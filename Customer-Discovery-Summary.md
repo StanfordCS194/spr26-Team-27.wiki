@@ -76,7 +76,7 @@ Similarly to students, we asked for any final thoughts regarding the proposed ap
 
 ## Prototype
 
-<img width="1624" height="1061" alt="Screenshot 2026-04-24 at 12 42 27 AM" src="https://github.com/user-attachments/assets/4f14bf3e-3d5e-4129-8d7c-656707f8bf5e" />
+<img width="1624" height="1061" alt="Screenshot 2026-04-24 at 12 42 27 AM" src="https://github.com/user-attachments/assets/c764b544-31d2-4f0b-baa0-7a7bd9703b06" />
 
 
 We shared a mock-data frontend prototype, observing users' impressions, reactions, and how they interacted with the application. In addition, we conceptually explained the prototype and potential features. To assess users' thoughts on our AI-generated answers feature, we described an example user flow:
