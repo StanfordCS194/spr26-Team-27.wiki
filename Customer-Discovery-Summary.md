@@ -73,8 +73,7 @@ Similarly to students, we asked for any final thoughts regarding the proposed ap
 | # | Role | Course(s) |
 |---|------|-----------|
 | 1 | Associate Professor (Teaching) of CS | CS 109, CS 106A |
-| 2 | Associate Professor (Teaching) of CS | CS 109, CS 106B, CS 107E, CS 106A, CS 107 |
-| 3 | Section Leader (Teaches CS lectures over the summer) | CS106A, CS106B |
+| 2 | Section Leader (Teaches CS lectures over the summer) | CS106A, CS106B |
 
 
 ## Prototype
