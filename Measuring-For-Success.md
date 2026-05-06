@@ -2,7 +2,7 @@
 
 Version 1.0 (May 2026)
 
-The goal this quarter is to test InLecture in at least one real Stanford CS lecture and see whether students find it useful. We're in week 6 of 10 and the app isn't live yet, so this doc captures targets we'll start tracking once we have a working prototype to test.
+The goal this quarter is to test InLecture in at least one real lecture and see whether students find it useful. We're in week 6 of 10 and the app isn't live yet, so this doc captures targets we'll start tracking once we have a working prototype to test.
 
 ## Score Key
 
