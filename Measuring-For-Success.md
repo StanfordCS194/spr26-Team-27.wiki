@@ -18,7 +18,7 @@ The goal this quarter is to test InLecture in at least one real lecture and see 
 
 | OKR | Detail | Score | Notes |
 |-----|--------|:-----:|-------|
-| **O1** | Test InLecture in a real Stanford CS lecture and confirm it helps students. | 0 | Goal is to validate the basic idea works with real students before worrying about scale. |
+| **O1** | Test InLecture in a real lecture and confirm it helps students. | 0 | Goal is to validate the basic idea works with real students before worrying about scale. |
 | KR1 | Run a working prototype in at least 1 live Stanford CS lecture by end of spring quarter (Week 10). | 0 | Realistic plan is one test session in Week 9 or 10, two if the prototype is stable enough. |
 | KR2 | 70% of students who use InLecture report they would use it again on a short post-lecture survey. | 0 | "Would use again" is a more concrete question than a satisfaction score. Survey kept to 3 questions to protect response rate. |
 | KR3 | Every AI response shown to students during testing cites the transcript or course material it came from. No hallucinated answers. | 0 | PRD treats this as a hard requirement. One ungrounded answer is enough to lose student trust. |
