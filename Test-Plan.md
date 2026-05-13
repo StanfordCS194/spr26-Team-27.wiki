@@ -48,7 +48,7 @@ Each tester gets **one** of the scripts below, depending on which persona we ass
  
 ### 3B. Returning-student script (5–7 min)
  
-> You used InLecture in last week's lecture and now Lecture 2 is live. Sign in with the credentials on your card, find Lecture 2 from your dashboard, and open it. **Ask one question while the lecture is live** and pay attention to where the answer says it came from — those little numbered chips are citations into the slides and transcript. Then open Lecture 1 (the completed one) and skim the transcript. We want to know whether you trust the answer and whether it feels like a study tool you'd actually use.
+> You used InLecture in last week's lecture and now Lecture 2 is live. Sign in with the credentials on your card, find Lecture 2 from your dashboard, and open it. **Ask one question while the lecture is live** and pay attention to where the answer says it came from — those little numbered chips are citations into the transcript. Then open Lecture 1 (the completed one) and skim the transcript. We want to know whether you trust the answer and whether it feels like a study tool you'd actually use.
  
 ### 3C. Instructor script (5–7 min)
  
@@ -88,24 +88,22 @@ We have two specific decisions we want tester reactions on. Observer should expl
 ### 4.3 Core feature / benefit evaluation (the value-prop test)
   
 **Benefit 1: Grounded in *this* class's materials, not the open web.**
-- Have a student tester ask a question whose answer obviously requires the slides (e.g. "what was the worked example you just did?"). After the answer streams, ask them: *Where do you think this answer came from?* Then click a citation. We want to know if the grounding is visible enough.
+- Have a student tester ask a question whose answer obviously requires the lecture (e.g. "what was the worked example you just did?"). After the answer streams, ask them: *Where do you think this answer came from?* Then click a citation. We want to know if the grounding is visible enough.
 - A/B value-prop ask: "If this were just ChatGPT with your course PDFs uploaded, would that be enough? What would be missing?"
-**Benefit 2: Real-time context — InLecture knows what slide / point in the lecture you're on.**
+
+**Benefit 2: Real-time context — InLecture knows what point in the lecture you're on.**
 - During the instructor flow, when the teammate-student taps "What just happened?", point out to the instructor that the gauge knows *which transcript line* the student was on (the "Jump to MM:SS" chip). Ask: would you actually use that mid-lecture?
-**Benefit 3: Cross-lecture connections.**
-- Returning-student persona: ask them to open Lecture 1 (completed) and then ask a question in Lecture 2 that references material from Lecture 1 ("how does this connect to what we did last week?"). Do they get a useful, grounded answer?
-**Benefit 4: Private Q&A → reduces friction of asking in a 300-person hall.**
+
+**Benefit 3: Private Q&A → reduces friction of asking in a 300-person hall.**
 - After the session, ask: "Imagine you're in the back row of Hewlett 200 and you didn't understand a definition. Would you raise your hand, text a friend, or open InLecture? Why?" This is the question we most want sticky-noted on the wall after testing day.
-**Fast-forward simulations we've already done so testers don't have to build state:**
-- Lecture 1 has a full transcript and ~12 deferred Q&As already attached — simulates a student returning to a finished lecture later that night to review.
-- The course materials index already has the CS 109 slide deck embedded, so RAG citations resolve to real slide titles.
+
+
 ### 4.4 Performance testing
  
 | Scenario | How we set it up | What we measure |
 | --- | --- | --- |
 | Multi-student burst on a single live lecture | 3 teammates on phones all hitting "Re-explain that" within 5 seconds while instructor is recording | (a) does the gauge update in <2s? (b) does any student client drop the realtime subscription? (c) does the transcript stall? |
 | Sustained recording | Instructor records continuously for ≥3 minutes | (a) chunk upload success rate from console logs (b) any visible drift between spoken word and transcript appearance |
-| Long transcript scroll | Open Lecture 1 (already-completed, full transcript) on a low-end device (one of us will bring a 2018 iPad) | Does transcript scrolling feel smooth? Does KaTeX rendering choke on the math-heavy sections? |
 | Streaming SSE under load | Have 2 students send live "Now" questions to the same active session simultaneously | Both answers stream without the second one stalling waiting for the first |
  
 ---
@@ -166,7 +164,7 @@ After the live session, we hand the tester a phone or laptop with a short Google
 4. What one thing would make you stop using InLecture? *(free text)*
 5. What one thing would make you tell a friend to use it? *(free text)*
 6. Was there anything you tried to do that the app didn't let you do? *(free text)*
-7. Compared to ChatGPT with a slide deck PDF uploaded, where does InLecture win for you? Where does it lose? *(free text)*
+7. Compared to ChatGPT with a slide deck PDF or transcript text uploaded, where does InLecture win for you? Where does it lose? *(free text)*
 
 ---
  
