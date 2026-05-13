@@ -39,7 +39,7 @@ We are testing the **deployed** app, not a local build. Testers do not need to i
 **Course state we've pre-seeded** (this is the "fast-forward" the assignment talks about — testers shouldn't have to build up history themselves):
  
 - **Lecture 1 — Counting**: already completed. Full transcript, ~12 deferred questions answered, citations into the slide deck.
-- **Lecture 2 — Combinatorics**: currently *live*. This is where most testing will happen.
+- **Lecture 2 — Combinatorics**: instructor presses record to mimic *live* lecture. This is where most testing will happen.
 - **Lecture 3 — What is Probability?**: scheduled — appears under "Upcoming" but not yet open.
 ---
  
