@@ -36,7 +36,7 @@ We are testing the **deployed** app, not a local build. Testers do not need to i
 | Returning student | Already enrolled, comes in for today's lecture | Use the credentials we'll write on the index card: `tester+returning@inlecture.org` / `inlecture-tester` |
 | Instructor | Running CS 109 — Lecture 2 is happening right now | Go directly to `https://www.inlecture.org/teach/cs-109/lectures/2` (no separate login UI yet — instructor access is by URL) |
  
-**Course state we've pre-seeded** (this is the "fast-forward" the assignment talks about — testers shouldn't have to build up history themselves):
+**Course state we've pre-seeded** (testers shouldn't have to build up history themselves):
  
 - **Lecture 1 — Counting**: already completed. Full transcript, ~12 deferred questions answered, citations into the slide deck.
 - **Lecture 2 — Combinatorics**: instructor presses record to start *live* lecture. This is where most testing will happen.
@@ -45,7 +45,7 @@ We are testing the **deployed** app, not a local build. Testers do not need to i
  
 ## 3. Pre-baked Workflows
  
-Each tester gets **one** of the scripts below, depending on which persona we assigned them. We follow the assignment's guidance: enough direction to hit the flows we care about, no more.
+Each tester gets **one** of the scripts below, depending on which persona we assigned them.
  
 ### 3A. New-student script (5–7 min)
  
@@ -62,9 +62,7 @@ Each tester gets **one** of the scripts below, depending on which persona we ass
 ---
  
 ## 4. What We Are Trying To Learn
- 
-Mapped to the four assignment areas. Each item is a thing a teammate-observer should specifically watch for.
- 
+  
 ### 4.1 Basic required functionality (does it work?)
  
 | Flow | Pass / fail signal |
@@ -93,9 +91,7 @@ We have two specific decisions we want tester reactions on. Observer should expl
 | Confusion gauge: numbers vs. semantic labels ("all clear" / "5 signals") | Does the instructor read the number, the label, or skip the gauge entirely and look at the bar chart? |
  
 ### 4.3 Core feature / benefit evaluation (the value-prop test)
- 
-These map directly to our PRD's core differentiators. We are not just asking "does it work" — we're asking "does this feel different from ChatGPT?"
- 
+  
 **Benefit 1: Grounded in *this* class's materials, not the open web.**
 - Have a student tester ask a question whose answer obviously requires the slides (e.g. "what was the worked example you just did?"). After the answer streams, ask them: *Where do you think this answer came from?* Then click a citation. We want to know if the grounding is visible enough.
 - A/B value-prop ask: "If this were just ChatGPT with your course PDFs uploaded, would that be enough? What would be missing?"
@@ -128,10 +124,11 @@ We are using **two channels in parallel** because we want both unfiltered live r
 - One teammate per tester sits beside them as a silent observer.
 - Observer fills out the sheet below in real time. **One sheet per tester.**
 - Sheets get photographed at the end of the session and uploaded to the team Wiki under `/midpoint-review/raw-notes/`.
-**Observer note template** (printed, one per tester):
+
+**Observer note template** (one per tester):
  
 ```
-Tester ID:          ___________   Persona: [ ] new-student [ ] returning-student [ ] instructor
+Tester Name:        ___________   Persona: [ ] new-student [ ] returning-student [ ] instructor
 Device:             [ ] laptop  [ ] phone  [ ] tablet
 Started:  __:__     Ended: __:__
  
@@ -159,6 +156,7 @@ _____|_______________|________________|________________
  
  
 — SURPRISE INTENT (something they tried to do that we didn't anticipate) —
+
 ```
  
 ### 5.2 Channel 2 — Post-test form (structured)
@@ -174,13 +172,7 @@ After the live session, we hand the tester a phone or laptop with a short Google
 5. What one thing would make you tell a friend to use it? *(free text)*
 6. Was there anything you tried to do that the app didn't let you do? *(free text)*
 7. Compared to ChatGPT with a slide deck PDF uploaded, where does InLecture win for you? Where does it lose? *(free text)*
-Form responses auto-export to a Google Sheet under `/midpoint-review/form-responses.xlsx`.
- 
-### Why two channels?
- 
-- Live notes alone are biased by the observer's framing and miss reflective thoughts.
-- A form alone forces context-switching during the session and loses the "in the moment" reactions.
-- Together they triangulate: friction we *saw* (notes) + friction the tester *remembers* (form). When the two disagree, that gap is itself a finding.
+
 ---
  
 ## 6. When To Intervene
