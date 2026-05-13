@@ -35,12 +35,7 @@ We are testing the **deployed** app, not a local build. Testers do not need to i
 | New student | Sees InLecture for the first time mid-quarter | Tap **Create an account** at `/signup`, enter any email + password, leave the course code as **`cs-109`** |
 | Returning student | Already enrolled, comes in for today's lecture | Use the credentials we'll write on the index card: `tester+returning@inlecture.org` / `inlecture-tester` |
 | Instructor | Running CS 109 — Lecture 2 is happening right now | Go directly to `https://www.inlecture.org/teach/cs-109/lectures/2` (no separate login UI yet — instructor access is by URL) |
- 
-**Course state we've pre-seeded** (testers shouldn't have to build up history themselves):
- 
-- **Lecture 1 — Counting**: already completed. Full transcript, ~12 deferred questions answered, citations into the slide deck.
-- **Lecture 2 — Combinatorics**: instructor presses record to start *live* lecture. This is where most testing will happen.
-- **Lecture 3 — What is Probability?**: scheduled — appears under "Upcoming" but not yet open.
+
 ---
  
 ## 3. Pre-baked Workflows
