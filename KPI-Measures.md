@@ -1,5 +1,4 @@
 # InLecture — KPI Measures (Measure for Success)
-## Headline
 
 **We met 3 KPIs.** The three development-side metrics (citation grounding,
 Q&A latency, transcript WER) cleared their targets against synthetic queries and
